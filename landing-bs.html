@@ -1,0 +1,631 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ManGo! | Administra tu negocio</title>
+        <!-- Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+        <!-- Bootstrap Icons -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/colors.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    </head>
+    <body>
+        <!-- ================= NAVBAR ================= -->
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                  <img src="img/logo1.png" class="logo-navbar me-2" alt="ManGo!">
+                   <!-- <span class="fw-bold fs-3 text-success"> ManGo! </span>-->
+
+                </a>
+                <button
+                    class="navbar-toggler"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse"
+                     id="menu">
+                    <ul class="navbar-nav mx-auto">
+                        <li>
+                            <a class="nav-link" href="#administracion">Administración</a>
+                        </li>
+                        <li>
+                            <a class="nav-link" href="#reportes">Reportes</a>
+                        </li>
+                        <li>
+                            <a class="nav-link" href="#pricing">Precios</a>
+                        </li>
+                    </ul>
+                    <a href="#demo" class="btn btn-mango">
+                        <i class="bi bi-play-fill me-2"></i>
+                        Comenzar
+                    </a>
+                </div>
+            </div>
+        </nav>
+        <!-- ================= HERO ================= -->
+        <section class="hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6"data-aos="fade-right">
+                        <span class="badge badge-mango mb-4">
+                            ERP en la nube
+                        </span>
+                        <h1 class="display-2 fw-bold">
+                            Administra tu empresa desde
+                            <span class="text-success">
+                                cualquier lugar
+                            </span>
+                        </h1>
+                        <p class="lead text-secondary my-4">
+                            Ventas, Inventario,Clientes, Facturación, Compras,Reportes,
+                            Producción y mucho más.
+                        </p>
+                        <div class="d-flex gap-3">
+                            <a href="#demo"class="btn btn-mango">
+                                Probar Demo
+                            </a>
+                            <a href="#pricing" class="btn btn-outline-mango">
+                                Ver Planes
+                            </a>
+                        </div>
+                        <div class="row stats">
+                            <div class="col">
+                                <h2>300+</h2>
+                                <p>Empresas</p>
+                            </div>
+                            <div class="col">
+                                <h2>99.9%</h2>
+                                <p>Disponibilidad</p>
+                            </div>
+                            <div class="col">
+                                <h2>24/7</h2>
+                                <p> Soporte</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 text-center"data-aos="fade-left">
+                        <img
+                            src="img/dashboard.png"
+                            class="img-fluid hero-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--==================================
+            ADMINISTRACIÓN
+        ===================================-->
+        <section class="section py-5" id="administracion">
+            <div class="container">
+                <div class="row align-items-center gy-5">
+                    <!-- Imagen -->
+                    <div class="col-lg-6">
+                        <img src="img/dashboard-admin.png"
+                             class="img-fluid hero-image"
+                             alt="Administración">
+                    </div>
+                    <!-- Texto -->
+                    <div class="col-lg-6">
+                        <span class="badge badge-mango mb-3">
+                            Administración
+                        </span>
+                        <h2 class="display-5 fw-bold mb-4">
+                            Administra todo tu negocio
+                            <span class="text-success">
+                                desde un solo lugar
+                            </span>
+                        </h2>
+                        <p class="lead text-secondary mb-4">
+                            Controla productos, inventarios, compras,
+                            clientes, proveedores y empleados desde una
+                            plataforma moderna, rápida e intuitiva.
+                        </p>
+                        <div class="row gy-3">
+                            <div class="col-md-6">
+                                <div class="feature-item">
+                                    <i class="bi bi-box-seam"></i>
+                                    <span>
+                                        Productos y servicios
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="feature-item">
+                                    <i class="bi bi-clipboard-data"></i>
+                                    <span>
+                                        Inventarios
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="feature-item">
+                                    <i class="bi bi-cart-check"></i>
+                                    <span>
+                                        Compras
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="feature-item">
+                                    <i class="bi bi-people"></i>
+                                    <span>
+                                        Clientes
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="feature-item">
+                                    <i class="bi bi-person-badge"></i>
+                                    <span>
+                                        Empleados
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="feature-item">
+                                    <i class="bi bi-truck"></i>
+                                    <span>
+                                        Proveedores
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#demo"
+                           class="btn btn-mango mt-5">
+                            <i class="bi bi-play-circle me-2"></i>
+                            Conocer el módulo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--==================================
+                REPORTES
+        ===================================-->
+        <section class="section py-5 bg-light" id="reportes">
+            <div class="container">
+                <div class="row align-items-center gy-5">
+                    <!-- Texto -->
+                    <div class="col-lg-6">
+                        <span class="badge badge-mango mb-3">
+                            Reportes
+                        </span>
+                        <h2 class="display-5 fw-bold mb-4">
+                            Toda la información de tu empresa
+                            <span class="text-success">en tiempo real</span>
+                        </h2>
+                        <p class="lead text-secondary mb-4">
+                            Consulta indicadores, analiza el comportamiento
+                            de tu negocio y toma decisiones con información
+                            actualizada desde cualquier dispositivo.
+                        </p>
+                        <div class="report-list">
+                            <div class="report-item">
+                                <i class="bi bi-graph-up-arrow"></i>
+                                <span>Ventas y utilidades</span>
+                            </div>
+                            <div class="report-item">
+                                <i class="bi bi-pie-chart"></i>
+                                <span>Indicadores financieros</span>
+                            </div>
+                            <div class="report-item">
+                                <i class="bi bi-box-seam"></i>
+                                <span>Inventario valorizado</span>
+                            </div>
+                            <div class="report-item">
+                                <i class="bi bi-calendar3"></i>
+                                <span>Comparativos por fechas</span>
+                            </div>
+                            <div class="report-item">
+                                <i class="bi bi-file-earmark-excel"></i>
+                                <span>Exportar a Excel y PDF</span>
+                            </div>
+                            <div class="report-item">
+                                <i class="bi bi-cloud-check"></i>
+                                <span>Información sincronizada</span>
+                            </div>
+                        </div>
+                        <a href="#demo" class="btn btn-mango mt-4">
+                            <i class="bi bi-bar-chart-fill me-2"></i>
+                            Explorar Reportes
+                        </a>
+                    </div>
+                    <!-- Imagen -->
+                    <div class="col-lg-6 text-center">
+                        <img src="img/dashboard-reportes.png"
+                             class="img-fluid hero-image"
+                             alt="Dashboard de Reportes">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--==================================
+                CRECIMIENTO
+        ===================================-->
+        <section class="section py-5" id="crecimiento">
+            <div class="container">
+                <div class="row align-items-center gy-5">
+                    <!-- Imagen -->
+                    <div class="col-lg-6">
+                        <img src="img/dashboard-crecimiento.png"
+                             class="img-fluid hero-image"
+                             alt="Crecimiento">
+                    </div>
+                    <!-- Información -->
+                    <div class="col-lg-6">
+                        <span class="badge badge-mango mb-3">Crecimiento</span>
+                        <h2 class="display-5 fw-bold mb-4">
+                            Haz crecer tu empresa
+                            <span class="text-success">todos los días</span>
+                        </h2>
+                        <p class="lead text-secondary mb-4">
+                            Convierte más clientes, fideliza los actuales y
+                            aumenta tus ingresos mediante herramientas
+                            inteligentes integradas en ManGo! ERP.
+                        </p>
+                        <div class="growth-grid">
+                            <div class="growth-card">
+                                <i class="bi bi-people-fill"></i>
+                                <h5>CRM</h5>
+                                <p>
+                                    Gestiona clientes y oportunidades.
+                                </p>
+                            </div>
+                            <div class="growth-card">
+                                <i class="bi bi-stars"></i>
+                                <h5>Fidelización</h5>
+                                <p>
+                                    Programas de puntos y recompensas.
+                                </p>
+                            </div>
+                            <div class="growth-card">
+                                <i class="bi bi-megaphone-fill"></i>
+                                <h5>Promociones</h5>
+                                <p>Crea descuentos y campañas fácilmente. </p>
+                            </div>
+                            <div class="growth-card">
+                                <i class="bi bi-graph-up-arrow"></i>
+                                <h5>Analítica</h5>
+                                <p>
+                                    Descubre tendencias de compra.
+                                </p>
+                            </div>
+                        </div>
+                        <a href="#demo"class="btn btn-mango mt-4"><i class="bi bi-rocket-takeoff me-2"></i>
+                            Impulsa tu negocio
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--==================================
+         DEMO
+         ===================================-->
+        <section class="section py-5 bg-light" id="demo">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="demo-box">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <span class="badge badge-mango mb-3">
+                                        Demo en línea
+                                    </span>
+                                    <h2 class="display-5 fw-bold mb-4">
+                                        Prueba ManGo!
+                                        <span class="text-success">
+                                            ahora mismo
+                                        </span>
+                                    </h2>
+                                    <p class="lead text-secondary mb-4">
+                                        Accede al sistema sin instalar nada.
+                                        Explora todas las funciones del ERP y descubre
+                                        cómo administrar tu empresa desde cualquier lugar.
+                                    </p>
+                                    <a href="https://www.mangoapp.co/demo_cafes"
+                                       target="_blank"
+                                       class="btn btn-mango btn-lg">
+                                        <i class="bi bi-play-circle-fill me-2"></i>
+                                        Abrir Demo
+                                    </a>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="login-card">
+                                        <h4 class="fw-bold mb-4">
+                                            Credenciales de acceso
+                                        </h4>
+                                        <div class="login-item">
+                                            <i class="bi bi-globe"></i>
+                                            <div>
+                                                <small>URL</small>
+                                                <a href="https://www.mangoapp.co/demo_cafes"
+                                                   target="_blank">
+                                                    www.mangoapp.co/demo_cafes
+                                                </a>
+                                            </div>
+                                        </div>
+                                        <div class="login-item">
+                                            <i class="bi bi-envelope-fill"></i>
+                                            <div>
+                                                <small>Correo</small>
+                                                <strong>
+                                                    demo@demo.com
+                                                </strong>
+                                            </div>
+                                        </div>
+                                        <div class="login-item">
+                                            <i class="bi bi-key-fill"></i>
+                                            <div>
+                                                <small>Contraseña</small>
+                                                <strong>
+                                                    demo
+                                                </strong>
+                                            </div>
+                                        </div>
+                                        <hr>
+                                        <div class="d-grid">
+                                            <a href="https://www.mangoapp.co/demo_cafes"
+                                               target="_blank"
+                                               class="btn btn-outline-mango">
+                                                Ingresar al ERP
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--==================================
+ PLANES
+ ===================================-->
+
+        <section class="section py-5" id="pricing">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <span class="badge badge-mango mb-3">
+                        Planes
+                    </span>
+                    <h2 class="display-5 fw-bold">
+                        Planes y precios
+                    </h2>
+                    <p class="lead text-secondary">
+                        Los mejores precios del mercado. Cambia de plan cuando quieras.
+                    </p>
+                </div>
+                <div class="row justify-content-center g-4">
+                    <!-- PLAN MENSUAL -->
+                    <div class="col-lg-5">
+                        <div class="pricing-card">
+                            <h3 class="fw-bold mb-4">
+                                Plan Mensual
+                            </h3>
+                            <div class="price">$35<span>USD / mes</span>
+                            </div>
+                            <p class="text-secondary mb-4">
+                                Por punto de venta
+                            </p>
+                            <ul class="pricing-features">
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Ventas, inventario y reportes
+                                </li>
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Soporte gratuito
+                                </li>
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Actualizaciones automáticas
+                                </li>
+                            </ul>
+                            <a href="#demo" class="btn btn-outline-mango w-100 btn-lg">
+                                Comienza ahora
+                            </a>
+                        </div>
+                    </div>
+                    <!-- PLAN ANUAL -->
+                    <div class="col-lg-5">
+                        <div class="pricing-card featured">
+                            <span class="popular">
+                                2 MESES GRATIS
+                            </span>
+                            <h3 class="fw-bold mb-4">
+                                Plan Anual
+                            </h3>
+                            <div class="price">$350 <span> USD / año  </span></div>
+                            <p class="text-secondary mb-4">
+                                Por punto de venta
+                            </p>
+                            <ul class="pricing-features">
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Ahorra $70 USD al año
+                               </li>
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Soporte prioritario
+                                </li>
+                                <li>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Ideal para empresas en crecimiento
+                                </li>
+                            </ul>
+                            <a href="#demo" class="btn btn-mango w-100 btn-lg">
+                                Obtener 2 meses gratis
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-note mt-5">
+                    <i class="bi bi-info-circle-fill me-2"></i>
+                    <strong>
+                        El soporte y las actualizaciones son completamente gratuitos.
+                    </strong>
+                    Cada nueva funcionalidad estará disponible automáticamente, sin pagos adicionales y sin necesidad de reinstalar el sistema.
+                </div>
+            </div>
+        </section>
+        <!--==================================
+        CTA
+        ===================================-->
+        <section class="py-5">
+            <div class="container">
+                <div class="cta-box">
+                    <div class="row align-items-center">
+                        <div class="col-lg-8">
+                            <h2 class="display-5 fw-bold text-white">
+                                Lleva tu empresa al siguiente nivel con ManGo!
+                            </h2>
+                            <p class="lead text-white mt-3 mb-0">
+                                Administra ventas, inventario, compras, clientes,
+                                reportes y mucho más desde una única plataforma.
+                            </p>
+                        </div>
+                        <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                            <a href="#demo"
+                               class="btn btn-light btn-lg me-2">
+                                <i class="bi bi-play-circle-fill me-2"></i>
+                                Probar Demo
+                            </a>
+                            <a href="#pricing"
+                               class="btn btn-outline-light btn-lg">
+                                Ver Planes
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--==================================
+        FOOTER
+        ===================================-->
+        <footer class="footer">
+            <div class="container">
+                <div class="row gy-5">
+                    <!-- Empresa -->
+                    <div class="col-lg-4">
+                        <h3 class="footer-logo">
+                            ManGo!
+                        </h3>
+                        <p class="footer-text">
+                            La plataforma ERP en la nube que integra ventas,
+                            inventario, compras, facturación, CRM, reportes
+                            y mucho más para ayudar a crecer tu empresa.
+                        </p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/mangoappco" target="_blank">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="https://www.instagram.com/mangoappco/" target="_blank">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/" target="_blank">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <a href="https://www.youtube.com/" target="_blank">
+                                <i class="bi bi-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Navegación -->
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="footer-title">
+                            Navegación
+                        </h5>
+                        <ul class="footer-links">
+                            <li><a href="#hero">Inicio</a></li>
+                            <li><a href="#ventas">Ventas</a></li>
+                            <li><a href="#administracion">Administración</a></li>
+                            <li><a href="#reportes">Reportes</a></li>
+                            <li><a href="#crecimiento">Crecimiento</a></li>
+                        </ul>
+                    </div>
+                    <!-- Recursos -->
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="footer-title">
+                            Recursos
+                        </h5>
+                        <ul class="footer-links">
+                            <li><a href="#pricing">Planes</a></li>
+                            <li><a href="#demo">Demo</a></li>
+                            <li><a href="#">Soporte</a></li>
+                            <li><a href="#">Preguntas Frecuentes</a></li>
+                            <li><a href="#">Política de Privacidad</a></li>
+                        </ul>
+                    </div>
+                    <!-- Contacto -->
+                    <div class="col-lg-4">
+                        <h5 class="footer-title">
+                            Contacto
+                        </h5>
+                        <div class="footer-contact">
+                            <div>
+                                <i class="bi bi-person-fill"></i>
+                                <span>
+                                    <strong>Danny Wayne Estrada</strong><br>
+                                    Fundador y CEO
+                                </span>
+                            </div>
+                            <div>
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <span>
+                                    Medellín - Colombia
+                                </span>
+                            </div>
+                            <div>
+                                <i class="bi bi-globe"></i>
+                                <a href="https://www.mangoapp.co"
+                                   target="_blank">
+                                    www.mangoapp.co
+                                </a>
+                            </div>
+                            <div>
+                                <i class="bi bi-whatsapp"></i>
+                                <a href="https://wa.me/573003144886"
+                                   target="_blank">
+                                    +57 300 314 4886
+                                </a>
+                            </div>
+                            <div>
+                                <i class="bi bi-envelope-fill"></i>
+                                <a href="mailto:info@mangoapp.co">
+                                    info@mangoapp.co
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <hr class="footer-divider">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="copyright">
+                            © 2026 ManGo! App. Todos los derechos reservados.
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <p class="copyright">
+                            Desarrollado con ❤️ en Colombia
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>

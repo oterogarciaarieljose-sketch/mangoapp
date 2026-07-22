@@ -1,0 +1,25 @@
+
+:root{
+
+    /* ========= Colores Corporativos ========= */
+    --primary:#4CAF50;
+    --primary-dark:#2E7D32;
+    --primary-light:#81C784;
+    --secondary:#8BC34A;
+    --tertiary:#009688;
+    --accent:#FFC107;
+    /* ========= Escala de grises ========= */
+    --dark:#1F2937;
+    --text:#374151;
+    --gray:#6B7280;
+    --light-gray:#E5E7EB;
+    --white:#FFFFFF;
+    --background:#F8FAFC;
+    /* ========= Sombras ========= */
+    --shadow-sm:0 4px 10px rgba(0,0,0,.05);
+    --shadow:0 10px 30px rgba(0,0,0,.08);
+    --shadow-lg:0 25px 60px rgba(0,0,0,.15);
+    /* ========= Bordes ========= */
+    --radius:20px;
+}
+
